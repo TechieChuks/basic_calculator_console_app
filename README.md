@@ -1,2 +1,9 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+# 🧮 Basic Calculator (Dart)
+
+A simple console-based calculator built with Dart that supports:
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+
+## 📦 Project Structure
